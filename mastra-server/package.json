@@ -20,6 +20,7 @@
     "@mastra/core": "1.86.0",
     "@mastra/duckdb": "1.19.2",
     "@mastra/libsql": "1.32.0",
+    "@mastra/mcp": "^2.12.0",
     "@mastra/memory": "1.41.3",
     "@mastra/observability": "1.24.3",
     "zod": "^4.4.3"
